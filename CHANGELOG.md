@@ -1,6 +1,58 @@
 # Changelog for [mdEditor](https://github.com/adiwg/mdEditor)
 
-## v1.3.2 (2006-02-05)
+
+## v1.4.0 (2026-11-14)
+
+Only new features and bugs related to [version 1.3.2](https://github.com/adiwg/mdEditor/releases/tag/v1.3.2) are included in the changelog. Issues and bugs that relate to, or resulted from, the upgrade of the Ember framework are not included. Pull requests from [PR #807](https://github.com/adiwg/mdEditor/pull/807) through PR [#xxx]() address issues related to the Ember framework from [version 3.15](https://blog.emberjs.com/tag/version-3-x/) to [version 4.12](https://blog.emberjs.com/tag/version-4-x).
+
+### New features
+
+  - Derive itisProxyUrl from the mdTranslatorAPI value [#736](https://github.com/mdEditor/issues/736)
+  - Trap for missing mdTranslator API URL [#738](https://github.com/mdEditor/issues/738)
+  - Expose the `itis-proxy-url` as a user setting [#762](https://github.com/mdEditor/issues/762)
+
+### Updates
+
+  - Upgrade Ember from 3.15 to 4.12 LTS (See PR https://github.com/adiwg/mdEditor/pull/817)
+  - Upgrade Node.js to version 20 [#891](https://github.com/mdEditor/issues/891)
+  - Added Github action to deploy a staging site [PR #873](https://github.com/adiwg/mdEditor/pull/873)
+  - Update/Issue 1 [#issue](https://github.com/mdEditor/issues/nnn)
+  - Update/Issue 1 [#issue](https://github.com/mdEditor/issues/nnn)
+
+### Bug fixes
+
+  - Fix Add trailing slash [#816](https://github.com/mdEditor/issues/816)
+  - ScienceBase publishing error "sb-publishEndpoint" [#815](https://github.com/adiwg/mdEditor/issues/815)
+  - Fix Extent tab unresponsive [#861](https://github.com/mdEditor/issues/861)
+  - Custom profiles cause unexpected behavior in thesaurus pick list [#883](https://github.com/adiwg/mdEditor/issues/883)
+
+
+### Removed
+
+  - Remove the default mdTranslatorAPI value from the setting.js file [#737](https://github.com/mdEditor/issues/737)
+
+### Associated Pull requests
+
+  - https://github.com/adiwg/mdEditor/pull/763
+  - https://github.com/adiwg/mdEditor/pull/766
+  - https://github.com/adiwg/mdEditor/pull/808
+  - https://github.com/adiwg/mdEditor/pull/818
+  - https://github.com/adiwg/mdEditor/pull/832
+  - https://github.com/adiwg/mdEditor/pull/871
+  - https://github.com/adiwg/mdEditor/pull/873
+  - https://github.com/adiwg/mdEditor/pull/886
+  - https://github.com/adiwg/mdEditor/pull/846
+
+
+**GitHub Changelog**: https://github.com/adiwg/mdEditor/compare/v1.3.2...v1.4.1
+
+
+## v1.4.0 (2026-11-20)
+
+Inadvertant release, See details for version 1.4.1.
+
+
+## v1.3.2 (2026-02-05)
 
 ### Bug fixes
 
